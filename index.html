@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureTech | Premium Computer & Mouse Showcase</title>
+    <meta name="description" content="Experience the pinnacle of technology with FutureTech. Futuristic PCs and ultra-precise gaming mice.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;600;900&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div id="custom-cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <header>
+        <nav class="glass-nav">
+            <div class="logo">FUTURE<span>TECH</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="i18n" data-key="nav_home">Home</a></li>
+                <li><a href="#performance" class="i18n" data-key="nav_pc">PC Lineup</a></li>
+                <li><a href="#gallery" class="i18n" data-key="nav_gallery">Gallery</a></li>
+                <li><a href="#precision" class="i18n" data-key="nav_mouse">Mouse</a></li>
+                <li><a href="#monitor" class="i18n" data-key="nav_monitor">Monitor</a></li>
+                <li><a href="#ecosystem" class="i18n" data-key="nav_eco">Eco-System</a></li>
+                <li><a href="#builder" class="i18n" data-key="nav_builder">Builder</a></li>
+                <li><a href="#specs" class="i18n" data-key="nav_specs">Specs</a></li>
+                <li><a href="#contact" class="i18n" data-key="nav_contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <span>/</span>
+                    <button class="lang-btn" data-lang="uz">UZ</button>
+                </div>
+                <button class="btn-primary i18n" data-key="order_now">Order Now</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content" data-reveal="left">
+                    <h1 class="glitch-text i18n" data-text="Next Generation Performance" data-key="hero_title">Next Generation Performance</h1>
+                    <p class="hero-subtitle i18n" data-key="hero_subtitle">Engineering the future of computing and precision control. Experience power without compromise.</p>
+                    <div class="hero-btns">
+                        <a href="#performance" class="btn-primary i18n" data-key="btn_explore_pc">Explore PC</a>
+                        <a href="#precision" class="btn-secondary i18n" data-key="btn_explore_mouse">Explore Mouse</a>
+                    </div>
+                </div>
+                <div class="hero-visual" data-reveal="right">
+                    <div class="glow-sphere"></div>
+                    <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&q=80&w=1000" alt="Futuristic PC Setup" class="floating-img">
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <p class="i18n" data-key="scroll_explore">Scroll to Explore</p>
+            </div>
+        </section>
+
+        <!-- Performance Section (PC) -->
+        <section id="performance" class="performance-section pad-y">
+            <div class="container">
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient i18n" data-key="pc_title">The Core Lineup</h2>
+                    <p class="i18n" data-key="pc_subtitle">A machine for every ambition. Choose your weapon.</p>
+                </div>
+
+                <div class="models-grid pad-b">
+                    <div class="model-card glass-card" data-reveal="up">
+                        <div class="model-img">
+                            <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&q=80&w=600" alt="Nexus Pro">
+                        </div>
+                        <h3>Nexus Pro</h3>
+                        <p class="i18n" data-key="model_nexus_desc">The ultimate all-rounder for professionals and gamers alike.</p>
+                        <div class="model-tags">
+                            <span class="tag">Flagship</span>
+                            <span class="tag">8K Ready</span>
+                        </div>
+                    </div>
+                    <div class="model-card glass-card" data-reveal="up">
+                        <div class="model-img">
+                            <img src="https://images.unsplash.com/photo-1555617766-c94804975da3?auto=format&fit=crop&q=80&w=600" alt="Quantum Workstation">
+                        </div>
+                        <h3>Quantum X</h3>
+                        <p class="i18n" data-key="model_quantum_desc">Engineered for heavy computation, AI training, and 3D rendering.</p>
+                        <div class="model-tags">
+                            <span class="tag">Workstation</span>
+                            <span class="tag">AI Engine</span>
+                        </div>
+                    </div>
+                    <div class="model-card glass-card" data-reveal="up">
+                        <div class="model-img">
+                            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&q=80&w=600" alt="Void Edition">
+                        </div>
+                        <h3>Void Elite</h3>
+                        <p class="i18n" data-key="model_void_desc">Minimalist design, maximum power. The stealthiest rig in the galaxy.</p>
+                        <div class="model-tags">
+                            <span class="tag">Stealth</span>
+                            <span class="tag">Liquid Cooled</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient i18n" data-key="nexus_details_title">Nexus Pro: Deep Dive</h2>
+                </div>
+                
+                <div class="feature-grid">
+                    <div class="feature-card glass-card" data-reveal="left">
+                        <div class="icon-box">⚡</div>
+                        <h3 class="i18n" data-key="feat_cpu_title">Quantum Processors</h3>
+                        <p class="i18n" data-key="feat_cpu_desc">Powered by the latest multi-threaded architecture for seamless multitasking and heavy workloads.</p>
+                    </div>
+                    <div class="feature-card glass-card" data-reveal="up">
+                        <div class="icon-box">❄️</div>
+                        <h3 class="i18n" data-key="feat_cool_title">Cryo-Liquid Cooling</h3>
+                        <p class="i18n" data-key="feat_cool_desc">Advanced thermal management system ensuring peak performance even under extreme stress.</p>
+                    </div>
+                    <div class="feature-card glass-card" data-reveal="right">
+                        <div class="icon-box">🌈</div>
+                        <h3 class="i18n" data-key="feat_rgb_title">Dynamic RGB Sync</h3>
+                        <p class="i18n" data-key="feat_rgb_desc">Million-color palette with reactive lighting that synchronizes with your gameplay and mood.</p>
+                    </div>
+                </div>
+
+                <div class="product-showcase">
+                    <div class="showcase-content" data-reveal="left">
+                        <h3 class="i18n" data-key="showcase_title">Industrial Elegance</h3>
+                        <p class="i18n" data-key="showcase_desc">A chassis forged from aerospace-grade aluminum and tempered obsidian glass. Every curve serves a purpose, every light tells a story.</p>
+                        <ul class="spec-highlights">
+                            <li><span>RTX 5090</span> Next-Gen Graphics</li>
+                            <li><span>128GB</span> DDR5 High-Speed RAM</li>
+                            <li><span>4TB</span> NVMe Gen5 Storage</li>
+                        </ul>
+                    </div>
+                    <div class="showcase-img" data-reveal="right">
+                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&q=80&w=1000" alt="PC Close-up">
+                    </div>
+                </div>
+
+                <!-- Quantum X Deep Dive -->
+                <div class="quantum-deep-dive pad-y">
+                    <div class="section-header align-center" data-reveal="up">
+                        <h2 class="title-gradient i18n" data-key="quantum_dive_title">Quantum X: Workstation Power</h2>
+                        <p class="i18n" data-key="quantum_dive_subtitle">The absolute pinnacle for AI, Rendering, and Science.</p>
+                    </div>
+
+                    <div class="exploded-view-container" data-reveal="up">
+                        <div class="exploded-view">
+                            <div class="part cpu-block i18n" data-key="part_cpu">64-Core CPU</div>
+                            <div class="part gpu-block i18n" data-key="part_gpu">Dual AI GPU</div>
+                            <div class="part ram-block i18n" data-key="part_ram">ECC Memory</div>
+                            <div class="part psu-block i18n" data-key="part_psu">1600W Power</div>
+                        </div>
+                    </div>
+
+                    <div class="quantum-features feature-grid">
+                        <div class="feature-card glass-card" data-reveal="left">
+                            <h3 class="i18n" data-key="feat_ai_title">AI Acceleration</h3>
+                            <p class="i18n" data-key="feat_ai_desc">Dedicated tensor cores for neural engine optimization.</p>
+                        </div>
+                        <div class="feature-card glass-card" data-reveal="up">
+                            <h3 class="i18n" data-key="feat_render_title">Infinite Rendering</h3>
+                            <p class="i18n" data-key="feat_render_desc">Hybrid ray-tracing cores for photorealistic 3D visualization.</p>
+                        </div>
+                        <div class="feature-card glass-card" data-reveal="right">
+                            <h3 class="i18n" data-key="feat_data_title">Massive Data</h3>
+                            <p class="i18n" data-key="feat_data_desc">High-bandwidth ECC memory for mission-critical reliability.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Void Elite "Stealth" Section -->
+        <section id="void-elite" class="void-section pad-y">
+            <div class="container">
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient i18n" data-key="void_showcase_title">Void Elite: Silent Power</h2>
+                    <p class="i18n" data-key="void_showcase_subtitle">Absolute silence. Absolute stealth. The hidden predator.</p>
+                </div>
+
+                <div class="void-interactive glass-card" data-reveal="up">
+                    <div class="void-visual">
+                        <div class="void-orb" id="void-orb">
+                            <div class="orb-inner"></div>
+                            <div class="orb-waves">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="void-info">
+                        <h3 class="i18n" data-key="void_mode_title">Engage Void Mode</h3>
+                        <p class="i18n" data-key="void_mode_desc">Silence all RGB and overclock the sub-zero cooling system.</p>
+                        <button class="btn-void" id="void-toggle">
+                            <span class="i18n" data-key="btn_void_on">Enter The Void</span>
+                            <span class="i18n hidden" data-key="btn_void_off">Restore Balance</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="void-features feature-grid">
+                    <div class="feature-card glass-card" data-reveal="left">
+                        <h3 class="i18n" data-key="feat_silent_title">0dB Technology</h3>
+                        <p class="i18n" data-key="feat_silent_desc">Next-gen fans that stop completely under light loads.</p>
+                    </div>
+                    <div class="feature-card glass-card" data-reveal="up">
+                        <h3 class="i18n" data-key="feat_stealth_title">Radar-Absorb</h3>
+                        <p class="i18n" data-key="feat_stealth_desc">Matte-black finish that reflects zero light for maximum stealth.</p>
+                    </div>
+                    <div class="feature-card glass-card" data-reveal="right">
+                        <h3 class="i18n" data-key="feat_nano_title">Nano Cooled</h3>
+                        <p class="i18n" data-key="feat_nano_desc">Liquid-metal thermal interfaces for extreme heat dissipation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Monitor Section -->
+        <section id="monitor" class="monitor-section pad-y">
+            <div class="container">
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient i18n" data-key="monitor_title">Apex Vision: 8K OLED</h2>
+                    <p class="i18n" data-key="monitor_subtitle">The window to another reality. Pure speed meets pure color.</p>
+                </div>
+
+                <div class="monitor-display-wrapper glass-card" data-reveal="up">
+                    <div class="monitor-container">
+                        <div class="monitor-frame">
+                            <div class="monitor-screen" id="monitor-screen">
+                                <div class="screen-content" id="screen-visual">
+                                    <div class="visual-gradient"></div>
+                                </div>
+                            </div>
+                            <div class="monitor-stand"></div>
+                        </div>
+                    </div>
+
+                    <div class="monitor-controls">
+                        <h3 class="i18n" data-key="display_mode">Display Profiles</h3>
+                        <div class="mode-btns">
+                            <button class="mode-btn active" data-mode="hdr">HDR Peak</button>
+                            <button class="mode-btn" data-mode="gaming">360Hz Pro</button>
+                            <button class="mode-btn" data-mode="night">Night Shift</button>
+                        </div>
+                        <div class="monitor-brief i18n" data-key="monitor_brief">
+                            Experience 1.07 billion colors with an ultra-fast 0.03ms GtG response time.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="monitor-features feature-grid">
+                    <div class="feature-card glass-card" data-reveal="left">
+                        <h3 class="i18n" data-key="feat_panel_title">8K Nano-OLED</h3>
+                        <p class="i18n" data-key="feat_panel_desc">True black levels and infinite contrast ratio for unparalleled immersion.</p>
+                    </div>
+                    <div class="feature-card glass-card" data-reveal="up">
+                        <h3 class="i18n" data-key="feat_hz_title">360Hz Refresh</h3>
+                        <p class="i18n" data-key="feat_hz_desc">Ultra-responsive performance for the most competitive environments.</p>
+                    </div>
+                    <div class="feature-card glass-card" data-reveal="right">
+                        <h3 class="i18n" data-key="feat_curve_title">1000R Curve</h3>
+                        <p class="i18n" data-key="feat_curve_desc">Perfectly matches the human eye's natural curvature.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section pad-y">
+            <div class="container">
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient">Visual Excellence</h2>
+                    <p>A closer look at the craftsmanship behind our hardware.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-reveal="up">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=600" alt="Gaming Setup 1">
+                        <div class="gallery-overlay">
+                            <span>The Command Center</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-reveal="up">
+                        <img src="https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?auto=format&fit=crop&q=80&w=600" alt="Hardware Detail">
+                        <div class="gallery-overlay">
+                            <span>Internal Mastery</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-reveal="up">
+                        <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&q=80&w=600" alt="Mouse Interior">
+                        <div class="gallery-overlay">
+                            <span>Precision Internals</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-reveal="up">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=600" alt="Retro Tech">
+                        <div class="gallery-overlay">
+                            <span>Evolution of Power</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-reveal="up">
+                        <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&q=80&w=600" alt="Workstation">
+                        <div class="gallery-overlay">
+                            <span>Creativity Unleashed</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-reveal="up">
+                        <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=600" alt="Keyboard Detail">
+                        <div class="gallery-overlay">
+                            <span>Tactile Response</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Precision Section (Mouse) -->
+        <section id="precision" class="precision-section pad-y">
+            <div class="container invert-flex">
+                <div class="hero-visual" data-reveal="left">
+                    <div class="glow-sphere pulse"></div>
+                    <img src="https://images.unsplash.com/photo-1527661591475-527312dd65f5?auto=format&fit=crop&q=80&w=1000" alt="Gaming Mouse" class="floating-img">
+                </div>
+                <div class="hero-content" data-reveal="right">
+                    <h2 class="title-gradient i18n" data-key="mouse_title">The Tool: Velocity M1</h2>
+                    <p class="i18n" data-key="mouse_subtitle">Precision is not a luxury, it's a requirement. The M1 offers sub-millimeter accuracy for the ultimate tactical advantage.</p>
+                    
+                    <div class="mouse-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">32,000</span>
+                            <span class="stat-label i18n" data-key="dpi_sensor">DPI Sensor</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">65g</span>
+                            <span class="stat-label i18n" data-key="weight_label">Ultra-Lightweight</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">8,000Hz</span>
+                            <span class="stat-label i18n" data-key="polling_rate">Polling Rate</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary i18n" data-key="mouse_details">View Mouse Details</button>
+                    
+                    <!-- Mouse Interactive Showcase -->
+                    <div class="mouse-interactive-wrapper glass-card pad-y" style="margin-top: 2rem;">
+                        <div class="mouse-sim-container">
+                            <h3 class="i18n" data-key="dpi_sim_title">DPI Engine Simulation</h3>
+                            <p class="i18n" data-key="dpi_sim_desc" style="font-size: 0.8rem; margin-bottom: 1rem;">Adjust the slider to feel the precision.</p>
+                            
+                            <div class="dpi-slider-group" style="display: flex; align-items: center; gap: 10px;">
+                                <span class="dpi-min" style="font-size: 0.7rem;">400</span>
+                                <input type="range" min="400" max="16000" value="1600" step="400" id="dpi-slider" class="dpi-slider" style="flex: 1;">
+                                <span class="dpi-max" style="font-size: 0.7rem;">16K</span>
+                            </div>
+                            <div class="dpi-output" id="dpi-output" style="font-size: 1.5rem; font-weight: 700; color: var(--clr-secondary);">1600 DPI</div>
+                        </div>
+
+                        <div class="mouse-customizer" style="margin-top: 2rem;">
+                            <h4 class="i18n" data-key="weight_title" style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; color: var(--clr-text-dim);">Weight Tuning</h4>
+                            <div class="weight-slots" style="display: flex; gap: 10px; justify-content: center; margin-top: 10px;">
+                                <div class="weight-slot active" data-weight="0" style="width: 40px; height: 40px; border: 1px dashed #444; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; cursor: pointer;">0g</div>
+                                <div class="weight-slot" data-weight="5" style="width: 40px; height: 40px; border: 1px dashed #444; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; cursor: pointer;">+5g</div>
+                                <div class="weight-slot" data-weight="10" style="width: 40px; height: 40px; border: 1px dashed #444; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; cursor: pointer;">+10g</div>
+                            </div>
+                            <p class="weight-status" style="font-size: 0.8rem; margin-top: 10px; color: var(--clr-text-dim);">
+                                <span class="i18n" data-key="total_weight">Total Weight:</span> <span id="current-weight" style="color: var(--clr-secondary); font-weight: 700;">62</span>g
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nexus Pro Builder Section -->
+        <section id="builder" class="builder-section pad-y">
+            <div class="container">
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient i18n" data-key="builder_title">Build Your Nexus Pro</h2>
+                    <p class="i18n" data-key="builder_subtitle">Custom forge your machine. Performance tailored to your vision.</p>
+                </div>
+                
+                <div class="builder-wrapper glass-card">
+                    <div class="builder-visual" data-reveal="left">
+                        <div class="pc-preview" id="pc-preview">
+                            <div class="pc-case">
+                                <div class="pc-glass"></div>
+                                <div class="pc-glow" id="pc-glow"></div>
+                                <div class="pc-components">
+                                    <div class="component gpu" id="gpu-visual"></div>
+                                    <div class="component ram" id="ram-visual"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-tag">
+                            <span class="currency">$</span><span id="total-price">3499</span>
+                        </div>
+                    </div>
+                    
+                    <div class="builder-controls" data-reveal="right">
+                        <div class="control-group">
+                            <h4 class="i18n" data-key="build_color">Chassis Glow</h4>
+                            <div class="color-options">
+                                <button class="color-btn active" data-color="#8a2be2" style="background: #8a2be2;"></button>
+                                <button class="color-btn" data-color="#00f2ff" style="background: #00f2ff;"></button>
+                                <button class="color-btn" data-color="#ff007f" style="background: #ff007f;"></button>
+                                <button class="color-btn" data-color="#39ff14" style="background: #39ff14;"></button>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <h4 class="i18n" data-key="build_gpu">Graphics Engine</h4>
+                            <select class="builder-select" id="gpu-select">
+                                <option value="0" data-price="0">NVIDIA RTX 5080 (Included)</option>
+                                <option value="500" data-price="500">NVIDIA RTX 5090 (+ $500)</option>
+                                <option value="1200" data-price="1200">2x NVIDIA RTX 5090 (+ $1200)</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <h4 class="i18n" data-key="build_ram">Memory (DDR5)</h4>
+                            <div class="option-grid">
+                                <button class="option-btn active" data-price="0">64GB</button>
+                                <button class="option-btn" data-price="200">128GB</button>
+                                <button class="option-btn" data-price="500">256GB</button>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <h4 class="i18n" data-key="build_storage">Storage (NVMe Gen5)</h4>
+                            <div class="option-grid">
+                                <button class="option-btn active" data-price="0">2TB</button>
+                                <button class="option-btn" data-price="150">4TB</button>
+                                <button class="option-btn" data-price="400">8TB</button>
+                            </div>
+                        </div>
+
+                        <button class="btn-primary w-full i18n" data-key="order_custom">Order Custom Rig</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Specs Section -->
+        <section id="specs" class="specs-section pad-y">
+            <div class="container shadow-bg">
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient i18n" data-key="specs_title">Technical Specifications</h2>
+                </div>
+                <div class="specs-wrapper glass-card" data-reveal="up">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="pc">Nexus Pro PC</button>
+                        <button class="tab-btn" data-tab="mouse">Velocity M1 Mouse</button>
+                    </div>
+                    <div class="tab-content active" id="pc-specs">
+                        <div class="spec-row">
+                            <span class="spec-name">Processor</span>
+                            <span class="spec-detail">Core i9-14900KS Ultra Edition</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-name">Graphics</span>
+                            <span class="spec-detail">NVIDIA GeForce RTX 5090 24GB</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-name">Memory</span>
+                            <span class="spec-detail">128GB G.Skill Trident Z5 RGB DDR5 8000MHz</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-name">Storage</span>
+                            <span class="spec-detail">Crucial T700 4TB NVMe Gen5 (12,400 MB/s)</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-name">OS</span>
+                            <span class="spec-detail">Windows 11 Pro Carbon Optimized</span>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="mouse-specs" style="display: none;">
+                        <div class="spec-row">
+                            <span class="spec-name">Sensor</span>
+                            <span class="spec-detail">TrueMove Air+ Optical</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-name">Switch Type</span>
+                            <span class="spec-detail">Optic-Magnet 100M Clicks</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-name">Connectivity</span>
+                            <span class="spec-detail">Quantum Wireless 2.0 / USB-C</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-name">Weight</span>
+                            <span class="spec-detail">65g Carbon Fiber Mesh</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eco-System Section -->
+        <section id="ecosystem" class="ecosystem-section pad-y">
+            <div class="container">
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient i18n" data-key="eco_title">The Integrated Core</h2>
+                    <p class="i18n" data-key="eco_desc">Unlock the full potential with our synchronized hardware ecosystem.</p>
+                </div>
+                <div class="eco-grid">
+                    <div class="eco-item glass-card" data-reveal="left">
+                        <div class="eco-visual">
+                            <img src="https://images.unsplash.com/photo-1547119957-637f8679db1e?auto=format&fit=crop&q=80&w=400" alt="Sync Hub">
+                        </div>
+                        <div class="eco-info">
+                            <h3>Sync Hub</h3>
+                            <p>One application to control every light, every fan, and every macro. Centralized power at your fingertips.</p>
+                        </div>
+                    </div>
+                    <div class="eco-item glass-card" data-reveal="up">
+                        <div class="eco-visual">
+                            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&q=80&w=400" alt="Cloud Link">
+                        </div>
+                        <div class="eco-info">
+                            <h3>Cloud Link</h3>
+                            <p>Your profiles follow you everywhere. Seamlessly switch between setups with zero latency.</p>
+                        </div>
+                    </div>
+                    <div class="eco-item glass-card" data-reveal="right">
+                        <div class="eco-visual">
+                            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80&w=400" alt="AI Overclock">
+                        </div>
+                        <div class="eco-info">
+                            <h3>AI Overclock</h3>
+                            <p>Neural engine that optimizes performance in real-time based on your specific application needs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="reviews-section pad-y">
+            <div class="container shadow-bg">
+                <div class="section-header align-center" data-reveal="up">
+                    <h2 class="title-gradient i18n" data-key="reviews_title">Community Feedback</h2>
+                </div>
+                <div class="reviews-slider" data-reveal="up">
+                    <div class="review-card glass-card">
+                        <div class="rating">★★★★★</div>
+                        <p>"The Nexus Pro is unlike anything I've used. The speed is intoxicating, and the build quality is absolutely museum-grade."</p>
+                        <div class="reviewer">
+                            <div class="avatar">EB</div>
+                            <div class="info">
+                                <strong>Erik Berg</strong>
+                                <span>Lead Game Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card glass-card">
+                        <div class="rating">★★★★★</div>
+                        <p>"Precision control was always a myth until I held the Velocity M1. Every gram feels intentional, every click is crisp."</p>
+                        <div class="reviewer">
+                            <div class="avatar">SJ</div>
+                            <div class="info">
+                                <strong>Sarah Jenkins</strong>
+                                <span>Competitive Gamer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card glass-card">
+                        <div class="rating">★★★★★</div>
+                        <p>"As a video editor, the liquid cooling is a lifesaver. Silently crushing 8K renders while looking like a piece of art."</p>
+                        <div class="reviewer">
+                            <div class="avatar">MA</div>
+                            <div class="info">
+                                <strong>Marcus Aurelio</strong>
+                                <span>Content Creator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section pad-y">
+            <div class="container">
+                <div class="contact-wrapper glass-card" data-reveal="up">
+                    <div class="contact-info">
+                        <h2 class="i18n" data-key="contact_title">Get In Touch</h2>
+                        <p class="i18n" data-key="contact_desc">Ready to upgrade your station? Contact our specialist team for a custom quote or tech support.</p>
+                        <div class="contact-details">
+                            <div class="detail">📍 123 Tech Avenue, Silicon Valley</div>
+                            <div class="detail">📧 support@futuretech.com</div>
+                            <div class="detail">📞 +1 (800) TECH-FUT</div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full i18n" data-key="btn_send">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">FUTURE<span>TECH</span></div>
+                <p>&copy; 2026 FutureTech Systems. Built for the elite.</p>
+                <div class="social-links">
+                    <a href="#">TW</a>
+                    <a href="#">IG</a>
+                    <a href="#">LI</a>
+                    <a href="#">YT</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
